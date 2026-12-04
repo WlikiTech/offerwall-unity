@@ -2,6 +2,12 @@
 
 All notable changes to the Rewardrail Offerwall Unity plugin.
 
+## [0.1.2] - 2026-12-04
+
+- Install from git: `https://github.com/WlikiTech/offerwall-unity.git#0.1.2`.
+- Android: EDM4U takes `com.rewardrail:offerwall:0.1.1`, which checks the device with Google Play Integrity under
+  Rewardrail's Google Cloud project. No change to the API.
+
 ## [0.1.1] - 2026-12-04
 
 - Install from git: `https://github.com/WlikiTech/offerwall-unity.git#0.1.1`.

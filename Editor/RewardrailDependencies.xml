@@ -12,7 +12,7 @@
       <repository>https://maven.google.com</repository>
     </repositories>
     <!-- Brings kotlin-stdlib 2.0.21, com.google.android.play:integrity 1.6.0 and play-services-tasks 18.4.1. -->
-    <androidPackage spec="com.rewardrail:offerwall:0.1.0" />
+    <androidPackage spec="com.rewardrail:offerwall:0.1.1" />
   </androidPackages>
 
   <iosPods>

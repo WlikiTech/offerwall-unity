@@ -1,6 +1,6 @@
 {
   "name": "com.rewardrail.offerwall",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "displayName": "Rewardrail Offerwall",
   "description": "Opens the Rewardrail offerwall in Android and iOS games. A thin wrapper over the native Rewardrail SDKs: rewards go to your server through the reward callback, never through the app.",
   "unity": "2021.3",
