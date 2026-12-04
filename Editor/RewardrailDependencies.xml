@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Native dependencies of the Rewardrail Offerwall plugin, resolved by the External Dependency Manager for Unity
+    (EDM4U, com.google.external-dependency-manager). Without EDM4U, add them by hand: see README.md › "Without EDM4U".
+-->
+<dependencies>
+  <androidPackages>
+    <repositories>
+      <repository>https://repo.maven.apache.org/maven2</repository>
+      <repository>https://maven.google.com</repository>
+    </repositories>
+    <!-- Brings kotlin-stdlib 2.0.21, com.google.android.play:integrity 1.6.0 and play-services-tasks 18.4.1. -->
+    <androidPackage spec="com.rewardrail:offerwall:0.1.0" />
+  </androidPackages>
+
+  <iosPods>
+    <!--
+        RewardrailOfferwall is not on the CocoaPods trunk. EDM4U writes pod 'RewardrailOfferwall', '0.1.0' into the
+        Podfile; RewardrailIosBuild (Editor) then points that line at the git repository (or at a local folder set in
+        REWARDRAIL_IOS_POD_PATH) before EDM4U runs pod install.
+    -->
+    <iosPod name="RewardrailOfferwall" version="0.1.0" minTargetSdk="14.0" addToAllTargets="false" />
+  </iosPods>
+</dependencies>

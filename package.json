@@ -1,0 +1,30 @@
+{
+  "name": "com.rewardrail.offerwall",
+  "version": "0.1.0",
+  "displayName": "Rewardrail Offerwall",
+  "description": "Opens the Rewardrail offerwall in Android and iOS games. A thin wrapper over the native Rewardrail SDKs: rewards go to your server through the reward callback, never through the app.",
+  "unity": "2021.3",
+  "documentationUrl": "https://offer.trackopia.in/docs",
+  "changelogUrl": "https://offer.trackopia.in/docs",
+  "licensesUrl": "https://offer.trackopia.in/docs",
+  "license": "UNLICENSED",
+  "keywords": [
+    "offerwall",
+    "rewardrail",
+    "rewarded",
+    "monetization",
+    "android",
+    "ios"
+  ],
+  "author": {
+    "name": "Rewardrail",
+    "url": "https://offer.trackopia.in"
+  },
+  "samples": [
+    {
+      "displayName": "Basic",
+      "description": "Init, fetch a signed user link from your server, open the offerwall, react to its events.",
+      "path": "Samples~/Basic"
+    }
+  ]
+}
