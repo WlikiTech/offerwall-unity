@@ -2,6 +2,12 @@
 
 All notable changes to the Rewardrail Offerwall Unity plugin.
 
+## [0.1.1] - 2026-12-04
+
+- Install from git: `https://github.com/WlikiTech/offerwall-unity.git#0.1.1`.
+- Android: EDM4U takes `com.rewardrail:offerwall:0.1.0` from Rewardrail's Maven repository
+  (`https://offer.trackopia.in/maven`), listed in `Editor/RewardrailDependencies.xml`. No change to the API.
+
 ## [0.1.0] - 2026-12-04
 
 First release.

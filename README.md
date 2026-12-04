@@ -8,15 +8,13 @@ Unity's main thread. Unity 2021.3 or later. Full documentation: https://offer.tr
 
 **The plugin.** In Unity, open Window › Package Manager › **+**, then do one of these:
 
-- **Add package from git URL…**: `https://github.com/WlikiTech/offerwall-unity.git#0.1.0`
-  (if the plugin sits in a sub-folder of the repository, add `?path=/sdk/unity` before `#0.1.0`)
-- **Add package from tarball…**: the `com.rewardrail.offerwall-0.1.0.tgz` file Rewardrail gives you
+- **Add package from git URL…**: `https://github.com/WlikiTech/offerwall-unity.git#0.1.1`
 
 Or add it to `Packages/manifest.json`:
 
 ```json
 "dependencies": {
-  "com.rewardrail.offerwall": "https://github.com/WlikiTech/offerwall-unity.git#0.1.0"
+  "com.rewardrail.offerwall": "https://github.com/WlikiTech/offerwall-unity.git#0.1.1"
 }
 ```
 
@@ -24,7 +22,8 @@ Or add it to `Packages/manifest.json`:
 (EDM4U, `com.google.external-dependency-manager`, for example from OpenUPM). It reads the plugin's
 `Editor/RewardrailDependencies.xml` and adds:
 
-- Android: `com.rewardrail:offerwall:0.1.0` from Maven Central, with its dependencies (kotlin-stdlib, Play Integrity).
+- Android: `com.rewardrail:offerwall:0.1.0` from Rewardrail's Maven repository (`https://offer.trackopia.in/maven`),
+  with its dependencies (kotlin-stdlib, Play Integrity) from Maven Central.
   In Project Settings › Player › Android › Publishing Settings, turn on **Custom Main Gradle Template** and **Custom
   Gradle Settings Template** so EDM4U writes the dependency into Gradle; then run Assets › External Dependency Manager ›
   Android Resolver › Resolve.
@@ -35,11 +34,9 @@ Or add it to `Packages/manifest.json`:
 ### Without EDM4U
 
 - Android: in `Assets/Plugins/Android/mainTemplate.gradle` (Custom Main Gradle Template), add
-  `implementation 'com.rewardrail:offerwall:0.1.0'` to `dependencies`, and make sure `mavenCentral()` and `google()`
-  are in the repositories of `settingsTemplate.gradle`. To use the file Rewardrail gives you instead of Maven Central,
-  put `offerwall-0.1.0.aar` in `Assets/Plugins/Android/` and add its dependencies to `mainTemplate.gradle` yourself:
-  `org.jetbrains.kotlin:kotlin-stdlib:2.0.21`, `com.google.android.play:integrity:1.6.0` and
-  `com.google.android.gms:play-services-tasks:18.4.1`.
+  `implementation 'com.rewardrail:offerwall:0.1.0'` to `dependencies`, and in the repositories of
+  `settingsTemplate.gradle` (Custom Gradle Settings Template) add `maven { url 'https://offer.trackopia.in/maven' }`
+  next to `mavenCentral()` and `google()`.
 - iOS: after building the Xcode project, add a `Podfile` next to it:
 
   ```ruby

@@ -25,7 +25,7 @@ namespace RewardrailOfferwall
     public static class Rewardrail
     {
         /// <summary>The version of this Unity plugin.</summary>
-        public const string Version = "0.1.0";
+        public const string Version = "0.1.1";
 
         /// <summary>The offers are on screen.</summary>
         public static event Action OnOfferwallShowed;

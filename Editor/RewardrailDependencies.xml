@@ -6,6 +6,8 @@
 <dependencies>
   <androidPackages>
     <repositories>
+      <!-- com.rewardrail:offerwall is served from Rewardrail's own Maven repository -->
+      <repository>https://offer.trackopia.in/maven</repository>
       <repository>https://repo.maven.apache.org/maven2</repository>
       <repository>https://maven.google.com</repository>
     </repositories>
